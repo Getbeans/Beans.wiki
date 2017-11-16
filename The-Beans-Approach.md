@@ -1,4 +1,4 @@
-## The Beans Way - Our Philosophies and Approaches
+## Our Guiding Principles
 
 Beans must deliver on these core principles:
 
@@ -15,6 +15,8 @@ Beans must deliver on these core principles:
 - **Empower Developers to Build What's Needed Very Quickly**
 - **Innovative and Smart**
 - **...all the above on ALL devices**
+
+## How? The Mindset
 
 How?  How do we achieve and maintain the above core principles?  It starts with a mindset of thinking that all the above is possible and then seeking the best path to make it happen.  None of us has all the answers.  Rather, we achieve our objectives together, as together we are innovative, smart, flexible, and eager.
 
