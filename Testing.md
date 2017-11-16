@@ -107,3 +107,9 @@ In the "single" website local tests, you have a standalone website, i.e. not mul
 Beans can run on both standalone and multisite sites.  Using your localhost web server app, create 2 multisites: (1) for a subdirectory mu and (2) the other for subdomain mu.
 
 Just like with the single standalone live test above, repeat the process for each of the sub-sites.  Try to break it.  If you do, figure out why, what's the root cause, and then fix the problem.  Repeat.
+
+## Writing Unit Tests
+
+I love writing unit tests. I do.  I'm an avid TDD (Test-Driven-Development) workflow engineer.
+
+.......more to come here.......
