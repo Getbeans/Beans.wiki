@@ -1,1 +1,0 @@
-We strive to be compliant to [WordPress Coding Standard (WPCS)](https://github.com/WordPress-Coding-Standards/WordPress-Coding-Standards).  That means for the most part, we follow the [WordPress Handbook Coding Standards](https://make.wordpress.org/core/handbook/best-practices/coding-standards/). Yes, there are exceptions, which are documented here.
