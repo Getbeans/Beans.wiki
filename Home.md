@@ -10,7 +10,7 @@ If you're new here, then it's important that you read the entire wiki, in order,
 
 All coding skill levels are welcome to contribute to Beans.  Seriously.  We'll help you, guide you, offer suggestions, do code reviews, and help you to successfully contribute.
 
-We also welcome your input.  Share your thoughts and insights in one of the [open issues](./issues) or on a [pull request](./pulls).
+We also welcome your input.  Share your thoughts and insights in one of the [open issues](../issues) or on a [pull request](../pulls).
 
 > ## Need Help?
 > Reach out on Slack in the `#contribute` group.  We are here to help you contribute to Beans!  And don't worry.  ALL QUESTIONS should be asked.  If you're wondering, someone else is too.
