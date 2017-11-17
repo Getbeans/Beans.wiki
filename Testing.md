@@ -27,7 +27,7 @@ Okay, did I convince you? I hope so.  I'll be building testing labs on [Know the
 Testing has multiple levels to it, each of which serves a different purpose and adds a layer of assurance to the project's stability and code coverage.
 
 1. Single unit tests (without WordPress)
-2. Integration test (WordPress runs)
+2. Integration tests (WordPress runs)
 3. Live single website testing on your local machine
 4. Live multisite testing on your local machine
 5. Alpha testing
