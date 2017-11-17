@@ -6,7 +6,7 @@ This guide assumes that you have git setup on your local machine, have a GitHub 
 
 GitHub Documentation: [Mac](https://help.github.com/articles/fork-a-repo/) | [Windows](https://help.github.com/articles/fork-a-repo/#platform-windows)
 
-The first step is fork Beans to your local GitHub account.  In doing so, you have your own copy Beans and are free to work without affecting the official Beans repository (repo). 
+The first step is to Beans to your local GitHub account.  In doing so, you have your own copy of Beans and are free to work without affecting the official Beans repository (repo). 
 
 1. Click on the "Fork" button in the upper right hand corner on this screen.
 2. Select to save it in your personal GitHub account.
@@ -81,7 +81,7 @@ GitHub Documentation: [click here](https://help.github.com/articles/creating-and
 git checkout -b name-of-your-branch
 ```
 
-What just happened?  Git created a new branch for you, checkout it out of version control, and switched you to it.  You are now on your new branch.  
+What just happened?  Git created a new branch for you, checked it out of version control, and switched you to it.  You are now on your new branch.  
 
 What does that mean?  Any changes you make on this branch will not affect any other branches.  You are safe to develop, test, and debug without impacting anyone else.
 
