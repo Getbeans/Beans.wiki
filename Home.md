@@ -37,7 +37,7 @@ Learn more by reading [The Beans Approach](The-Beans-Approach)
 
 ## Contributor's Quick Start
 
-The Quick Start provides you with (yes, you guessed it) quick start for setup and how to contribute.  It includes how to fork, clone, setup the upstream, keep things in sync, branching, submitting pull requests, and more.
+The Quick Start provides you with (yes, you guessed it) a quick start for setup and how to contribute.  It includes how to fork, clone, setup the upstream, keep things in sync, branching, submitting pull requests, and more.
 
 Please take the time to read [this wiki page](Contributors-Quick-Start).
 
