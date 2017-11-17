@@ -1,4 +1,4 @@
-Let's get you setup and ready to start writing code and tests.  This Quick Start Guide gives you what you need to:
+Let's get you set up and ready to start writing code and tests.  This Quick Start Guide gives you what you need to:
 
 1. Setup your machine.
 2. Interact with git and GitHub - See the [Git Cheatsheet](Git-Cheatsheet)
