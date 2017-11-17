@@ -33,7 +33,7 @@ Testing has multiple levels to it, each of which serves a different purpose and 
 5. Alpha testing
 6. Beta testing
 
-There are other forms of testing too include Usability Tests.  We'll focus on the 1-4 above.
+There are other forms of testing, including Usability Tests.  We'll focus on 1-4 above.
 
 > ## Need Help?
 > Reach out on Slack in the `#contribute` group.  We are here to help you contribute to Beans!  And don't worry.  ALL QUESTIONS should be asked.  If you're wondering, someone else is too.
@@ -60,7 +60,7 @@ What happens?  WordPress never runs. Our unit tests test only our code.  That's 
 
 #### When are Unit Tests Needed?
 
-They are almost always needed across the board.  Rarely though is a codebase 100% tested and code coverage.  We will strive for 90% and keep pushing for full coverage.
+They are almost always needed across the board.  Rarely though is a codebase 100% tested and has full code coverage.  We will strive for 90% and keep pushing for full coverage.
 
 **A rule of thumb**: Test it and submit your tests with your PR.
 
@@ -68,9 +68,9 @@ They are almost always needed across the board.  Rarely though is a codebase 100
 
 An integration test means that we are integrating a third-party dependency(ies) to run with our code in order to test the application's functionality.  In other words, it tests how does everything run together in a testing environment.
 
-To do this, you would need to install and setup the WordPress Automated Testing Suite. Instructions are found [here for PHP](https://make.wordpress.org/core/handbook/testing/automated-testing/phpunit/) and [here for JavaScript](https://make.wordpress.org/core/handbook/testing/automated-testing/qunit/).
+To do this, you would need to install and set up the WordPress Automated Testing Suite. Instructions are found [here for PHP](https://make.wordpress.org/core/handbook/testing/automated-testing/phpunit/) and [here for JavaScript](https://make.wordpress.org/core/handbook/testing/automated-testing/qunit/).
 
-If you've contributed to WordPress Core or some theme/plugin that uses these automated tests, then likely you are already setup and ready to go.
+If you've contributed to WordPress Core or some theme/plugin that uses these automated tests, then you are likely already set up and ready to go.
 
 #### When are Integration Tests Needed?
 
@@ -95,7 +95,7 @@ Bottomline: We first do our single unit test per function.  Then we build the ne
 
 We all manually test in the wild by running the website and seeing what happens. Right?  This technique is valid and extremely helpful once we've completed the single unit tests and integration tests.  Now it's time to run the website for real and try to break it.
 
-In the "single" website local tests, you have a standalone website, i.e. not multisite.  It's running on your machine.  You have the latest version of a Beans' branch that you're want to test.  
+In the "single" website local tests, you have a standalone website, i.e. not multisite.  It's running on your machine.  You have the latest version of a Beans' branch that you want to test.  
 
 1. Turn on Debug mode.
 2. Run the site and try to break it.  
