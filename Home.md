@@ -19,15 +19,8 @@ We also welcome your input.  Share your thoughts and insights in one of the [ope
 
 Beans must deliver on these core principles:
 
-- **Stable, No-Fuss, No-Issues "One-Click" Updates** 
-     - It's all about _trust_ when clicking that update button. 
-     - It's our job to foster and keep that trust.
-     - It's our job to make sure it works _every single time with no issues or fuss. Simple. Easy. Quiet._
+- **Stable, No-Fuss, No-Issues "One-Click" Updates**
 - **"Knock Your Socks Off" Performance**
-     - Beans is incredibly fast.
-     - It's our job to make it faster.
-     - It's our job to push for the highest performance scores.
-     - It's our job to ensure search engines love Beans.
 - **Be Seen with "Rank on Top"**
 - **Empower Developers to Build What's Needed Very Quickly**
 - **Innovative and Smart**
