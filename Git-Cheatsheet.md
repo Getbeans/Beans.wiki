@@ -6,7 +6,7 @@ This guide assumes that you have git setup on your local machine, have a GitHub 
 
 GitHub Documentation: [Mac](https://help.github.com/articles/fork-a-repo/) | [Windows](https://help.github.com/articles/fork-a-repo/#platform-windows)
 
-The first step is to Beans to your local GitHub account.  In doing so, you have your own copy of Beans and are free to work without affecting the official Beans repository (repo). 
+The first step is to fork Beans to your local GitHub account.  In doing so, you have your own copy of Beans and are free to work without affecting the official Beans repository (repo). 
 
 1. Click on the "Fork" button in the upper right hand corner on this screen.
 2. Select to save it in your personal GitHub account.
@@ -87,7 +87,7 @@ What does that mean?  Any changes you make on this branch will not affect any ot
 
 ## Fetch Changes From Upstream (Official Beans Repo)
 
-Lots of people are contributing to Beans.  Therefore, the codebase will get changes while you are working on your branch.  You need to keep your local (on your computer) and remote (your copy in your GitHub repo) up-to-date.
+Lots of people are contributing to Beans.  Therefore, the codebase will get changed while you are working on your branch.  You need to keep your local (on your computer) and remote (your copy in your GitHub repo) up-to-date.
 
 When the main `development` branch on Beans (`upstream`) changes, you can fetch and merge those changes by doing the following:
 
