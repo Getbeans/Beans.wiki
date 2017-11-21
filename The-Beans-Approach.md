@@ -23,7 +23,7 @@ As a member of Beans team, it's our job to make sure updates work...every single
 
 If we have dependencies that need to be installed or updated too, we will make it incredible easy, simple, and quiet for users.
 
-### Knock Your Socks Off" Performance
+### "Knock Your Socks Off" Performance
 
 Performance matters!  It's one of the key metrics that differentiates Beans from other frameworks and themes.  Beans promises to "Knock Your Socks Off" when you use it!
 
