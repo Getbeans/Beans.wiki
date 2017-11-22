@@ -2,7 +2,7 @@ This wiki page provides you with our testing processes, quick start and setup, a
 
 ## Overview
 
-### Our Guiding Principle: REQUIREMENT!
+### Our Guiding Principle: Test. Test. Test.
 
 Our guiding principle is:
 
@@ -54,7 +54,9 @@ Using monkey patching, which is also called to _mock_ a dependency, we can jump 
 
 What happens is: WordPress never runs when unit testing.  Instead, using the command line, we run our tests by typing: `phpunit`.  Everything we need loads and runs, test-by-test.
 
-How do we mock or monkey patch? We have standardized on [Brain Monkey](http://brain-wp.github.io/BrainMonkey/) by [Giuseppe Mazzapica](https://twitter.com/gmazzap).  Brain Monkey gives us the means to _mock_ any functionality we want.
+#### How do we mock or monkey patch? 
+
+We have standardized on [Brain Monkey](http://brain-wp.github.io/BrainMonkey/) by [Giuseppe Mazzapica](https://twitter.com/gmazzap).  Brain Monkey gives us the means to _mock_ any functionality we want.
 
 What happens?  WordPress never runs. Our unit tests test only our code.  That's it.  We can then focus our energies on the quality, performance, and functionality of our stuff.
 
@@ -63,6 +65,21 @@ What happens?  WordPress never runs. Our unit tests test only our code.  That's 
 They are almost always needed across the board.  Rarely though is a codebase 100% tested and has full code coverage.  We will strive for 90% and keep pushing for full coverage.
 
 **A rule of thumb**: Test it and submit your tests with your PR.
+
+#### How to run the unit tests?
+
+You'll need access to a command line tool, like Terminal (Mac), the one built into PhpStorm, or others.
+
+1. In the command line app, navigate to the Beans theme directory.
+2. Then type: 
+
+```
+composer tests-unit
+```
+
+3. Press return/enter.
+
+The unit test will run and give you a report of what passed and failed.  Failures are listed for you to check your code.
 
 ### Integration Tests (With WordPress)
 
