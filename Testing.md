@@ -1,5 +1,22 @@
 This wiki page provides you with our testing processes, quick start and setup, and our best practices.
 
+Links
+
+- [Quick Start](#quick-start)
+- [Overview](#overview)
+
+## Quick Start
+
+1. Tests are required.
+2. Beans has 2 types of tests baked into it:
+   - [unit tests](#unit-tests-without-wordpress) - standalone unit tests that test single functionality without WordPress.  We use [Brain Monkey](http://brain-wp.github.io/BrainMonkey/) in our unit tests to monkey patch WordPress functions on a test-by-test basis.
+   - [integration tests](#integration-tests-with-wordpress) - tests run with WordPress
+3. Everything you need to write and run tests in baked into the `development` version.  Refer to the [Quick Start Setup Guide](https://github.com/Getbeans/Beans/wiki/Contributors-Quick-Start#setting-up-your-machine) to get it installed and setup.
+4. To run tests, do the following in your favorite command line app:
+   - Unit tests - type: `composer tests-unit`
+   - Integration tests - type: `composer tests-integration`
+
+
 ## Overview
 
 ### Our Guiding Principle: Test. Test. Test.
@@ -52,7 +69,7 @@ In our tests, we _assume_ and _expect_ that when we call `get_the_ID()`, we get 
 
 Using monkey patching, which is also called to _mock_ a dependency, we can jump around code that is not in Beans, such as WordPress Core functions.  
 
-What happens is: WordPress never runs when unit testing.  Instead, using the command line, we run our tests by typing: `phpunit`.  Everything we need loads and runs, test-by-test.
+What happens is: WordPress never runs when unit testing.  Instead, using the command line, we run our tests by typing: `composer test-unit`.  Everything we need loads and runs, test-by-test.
 
 #### How do we mock or monkey patch? 
 
@@ -74,7 +91,7 @@ You'll need access to a command line tool, like Terminal (Mac), the one built in
 2. Then type: 
 
 ```
-composer tests-unit
+composer test-unit
 ```
 
 3. Press return/enter.
