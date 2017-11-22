@@ -55,7 +55,7 @@ There are other forms of testing, including Usability Tests.  We'll focus on 1-4
 > ## Need Help?
 > Reach out on Slack in the `#contribute` group.  We are here to help you contribute to Beans!  And don't worry.  ALL QUESTIONS should be asked.  If you're wondering, someone else is too.
 
-#### Single Unit Tests (without WordPress)
+#### Unit Tests (without WordPress)
 
 A core principle of testing is to test in isolation.  Have you heard that phrase before?  It means that you are testing a single unit and not the framework, language, application, etc.  Huh?  You are testing the functionality within a function or method, i.e. one single function.
 
