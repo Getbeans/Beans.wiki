@@ -129,5 +129,16 @@ git push origin development
 ```
 You may need to enter your passphrase.  What's happening?  Git on your computer is pushing your `development` branch to GitHub.  When it's done, your copy of Beans in your GitHub account will be up-to-date.
 
+## Checkout a Branch
 
+Work is done in a branch. 
 
+```
+git checkout <name-of-the-branch>
+```
+
+For example, if you are working on a branch called `fix-issue-xyz`, you'd type:
+
+```
+git checkout fix-issue-xyz
+```
