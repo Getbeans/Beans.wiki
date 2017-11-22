@@ -4,6 +4,7 @@ Links
 
 - [Quick Start](#quick-start)
 - [Overview](#overview)
+- [Writing Tests](#writing-unit-tests)
 
 ## Quick Start
 
