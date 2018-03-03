@@ -22,7 +22,7 @@ The next step is to get your copy of Beans from your GitHub account onto your lo
 3. Click on the clipboard icon that's on the right hand side of the URL.  Now you have a copy of the URL.
 4. Open up your favorite command line app. 
 5. Navigate to your project.
-6. Then type `git clone ` and paste the URL link you copied earlier. 
+6. Then type `git clone `, paste the URL link you copied earlier, and then ` tm-beans`.
 7. Press `return` or `enter` on your keyboard.  
 
 Git is now cloning the repository to your machine.
