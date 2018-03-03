@@ -21,7 +21,7 @@ The next step is to get your copy of Beans from your GitHub account onto your lo
 2. On the right hand side of the screen, there's a green button labelled "Clone or download".  Click on that button.
 3. Click on the clipboard icon that's on the right hand side of the URL.  Now you have a copy of the URL.
 4. Open up your favorite command line app. 
-5. Navigate to your project.
+5. Navigate to your project's `wp-content/themes/` directory.
 6. Then type `git clone `, paste the URL link you copied earlier, and then ` tm-beans`.
 7. Press `return` or `enter` on your keyboard.  
 
