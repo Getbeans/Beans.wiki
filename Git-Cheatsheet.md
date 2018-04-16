@@ -122,6 +122,8 @@ What's happening?  The new changes from Beans (`upstream`) are being merged into
 
 When it's done, your `development` branch is up-to-date.
 
+>A shortcut is to use `git pull upstream development`. `git pull` combines `git fetch` and `git merge` all into one command.
+
 5. Now it's time to get your `remote` copy of Beans up-to-date. Huh?  `remote` means the copy in your GitHub account (on GitHub and not on your local machine).  It's the remote `origin` you saw above when you typed `git remote -v`.
 
 ```
@@ -142,3 +144,34 @@ For example, if you are working on a branch called `fix-issue-xyz`, you'd type:
 ```
 git checkout fix-issue-xyz
 ```
+
+## Keeping Your Branch Up-to-Date
+
+The `development` branch is being updated frequently as Pull Requests are approved and then merged.  You want to keep your feature branch up-to-date **often** to ensure you have the latest changes and to minimize merge conflicts.
+
+**Step 1: Update your development branch**
+
+Pull the latest code from the Beans repo's `development` branch to your local machine by doing:
+
+```
+git checkout development
+git pull remote development
+```
+**Step 2: Rebase Development to Your Branch**
+
+To update your feature branch with the latest code from `development`, do the following:
+
+```
+git checkout <name-of-your-branch>
+git rebase development
+```
+
+For example, let's say your branch is named `tests/api/html`, then here would be the commands:
+
+```
+git checkout tests/api/html
+git rebase development
+```
+
+- The first commands _checks out your branch_ and moves the `HEAD` to point to the last commit on that branch. 
+- The next command updates your branch with the latest changes from `development`.
