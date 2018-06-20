@@ -24,7 +24,7 @@ Here's what you'll need:
 4. A GitHub account.
 5. SSH setup on your local machine to your GitHub account - [Mac](https://knowthecode.io/labs/local-development-environment-setup-mac/setting-ssh-github) | [Windows](https://knowthecode.io/labs/local-development-environment-setup-windows/setting-ssh-github).
 6. Composer globally installed on your [Mac](https://knowthecode.io/labs/local-development-environment-setup-mac/composer) or [Windows](https://knowthecode.io/labs/local-development-environment-setup-windows/composer) machine.
-7. Node and npm installed on your [Mac](https://knowthecode.io/labs/local-development-environment-setup-mac/node-npm) or [Windows](https://knowthecode.io/labs/local-development-environment-setup-windows/node-npm) machine.
+7. For Beans v2 and up only: Node and npm installed on your [Mac](https://knowthecode.io/labs/local-development-environment-setup-mac/node-npm) or [Windows](https://knowthecode.io/labs/local-development-environment-setup-windows/node-npm) machine.
 8. Command line app such as Terminal on Mac, Window's built-in app, or the built-in terminal in PhpStorm.
 
 ### Setting Up Beans Development Version
