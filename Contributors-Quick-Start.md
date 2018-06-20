@@ -33,7 +33,7 @@ Once you above all of the global dependencies setup and ready to go, now you're 
 
 1. [Fork Beans](https://github.com/Getbeans/Beans/wiki/Git-Cheatsheet#fork-beans) to your GitHub account.
 2. On your local machine, create a development site with your localhost app.  If using Local, here's a suggested setup:
-     - Create a custom site named "beans-dev", which will be http://beansdev.local.
+     - Create a custom site named "beans-dev", which will be http://beansdev.test.
      - If working on Beans 1.x versions, here's the setup:
             - PHP Version 5.2.17 (for running the local site) and 5.6 when running tests (unless you have PHP 5.6 or higher globally installed on your Mac).
             - Web server - either apache or nginx.
@@ -45,7 +45,7 @@ Once you above all of the global dependencies setup and ready to go, now you're 
 3. [Clone Beans](https://github.com/Getbeans/Beans/wiki/Git-Cheatsheet#clone-beans) to your new local development site.
 4. In the `wp-content/themes/tm-beans` folder, do the following:
     - Type: `composer install`.  Composer installs of the development dependencies.
-    - Type: `npm install` to install of the node dependencies.
+    - For Beans v2 and up only, type: `npm install` to install of the node dependencies.
 5. Let's check that it's setup and ready for you:
     - Type: `composer phpcs-tests`.  It should pass all of the PHPCS sniffer tests.
     - Type: `composer test-unit`.  It should run and pass all of the [Unit Tests](https://github.com/Getbeans/Beans/wiki/Testing#unit-tests-without-wordpress).
