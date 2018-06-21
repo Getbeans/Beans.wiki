@@ -155,7 +155,7 @@ Pull the latest code from the Beans repo's `development` branch to your local ma
 
 ```
 git checkout development
-git pull remote development
+git pull upstream development
 ```
 **Step 2: Rebase Development to Your Branch**
 
